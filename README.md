@@ -1,3 +1,5 @@
+
+
 # ⚽ Club-Based Player Explorer
 
 Find the app here- [FIFA23 Analayzer](https://preswald-fifa23-player-analysis-ucbcrhf2-ndjz2ws6la-ue.a.run.app/) and [AI Analytics](https://fifa23-ai-analytics.streamlit.app/)
@@ -42,7 +44,7 @@ The app helps users better understand football players' performance across diffe
 
 ### Prerequisites
 
-1. **Install Python**: Ensure you have Python 3.7 or higher installed. You can download Python from [here](https://www.python.org/downloads/).
+1. **Install Python**: Ensure you have Python 3.8 or higher installed. You can download Python from [here](https://www.python.org/downloads/).
    
 2. **Install Required Packages**: The project relies on the following Python libraries:
    - `pandas` for data manipulation
